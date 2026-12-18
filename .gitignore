@@ -1,0 +1,9 @@
+.env
+.cfconfig.json
+.cfconfig-server.json
+.cfconfig-web.json
+/_promo/
+*.log
+/.engine/
+/WEB-INF/
+/tests/_upload_probe.cfm

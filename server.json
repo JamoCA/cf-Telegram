@@ -1,0 +1,13 @@
+{
+    "name":"telegram-cfc",
+    "openBrowser":false,
+    "app":{
+        "cfengine":"adobe@2016"
+    },
+    "web":{
+        "host":"0.0.0.0",
+        "http":{
+            "port":"8817"
+        }
+    }
+}
